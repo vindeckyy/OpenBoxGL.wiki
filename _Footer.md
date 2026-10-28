@@ -5,6 +5,7 @@
     <br>
     <a href="https://github.com/vindeckyy/OpenBoxGL/issues">Issues</a> ·
     <a href="https://github.com/vindeckyy/OpenBoxGL/discussions">Discussions</a> ·
-    <a href="https://github.com/vindeckyy/OpenBoxGL/security/policy">Security policy</a>
+    <a href="https://github.com/vindeckyy/OpenBoxGL/security/policy">Security policy</a> ·
+    <a href="https://www.buymeacoffee.com/haydenopenbox">Buy me a coffee</a>
   </sub>
 </p>
